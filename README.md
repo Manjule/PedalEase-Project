@@ -1,4 +1,5 @@
 📊 PedalEase: Converting Casual Riders into Loyal Annual Members
+
 📝 Problem Statement
 
 PedalEase seeks to increase recurring revenue by converting casual riders into annual members. To achieve this, the company needs to analyze differences in riding behavior and preferences between the two groups, identify casual riders most likely to convert, and design targeted campaigns that encourage membership adoption.
